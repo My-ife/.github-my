@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vercel Speed Insights Example</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        
+        .info-box {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        pre {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        
+        .status {
+            color: #10b981;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Vercel Speed Insights Integration</h1>
+        
+        <div class="info-box">
+            <strong>Status: <span class="status">Active</span></strong>
+            <p>Speed Insights is automatically injected and monitoring your web performance metrics.</p>
+        </div>
+        
+        <h2>For Plain HTML Sites</h2>
+        <p>This HTML file demonstrates how to integrate Vercel Speed Insights with plain HTML (no package installation needed):</p>
+        
+        <pre>&lt;script&gt;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+&lt;/script&gt;
+&lt;script defer src="https://cdn.vercel-analytics.com/v1/speed-insights/script.js"&gt;&lt;/script&gt;</pre>
+        
+        <h2>For Frameworks (Node.js/Next.js/React)</h2>
+        <p>See <code>index.js</code> for an example of how to import and use <code>injectSpeedInsights()</code> in your entry point.</p>
+        
+        <div class="info-box">
+            <strong>Important Notes:</strong>
+            <ul>
+                <li>Speed Insights must run on the client side</li>
+                <li>Call <code>injectSpeedInsights()</code> early in your application lifecycle</li>
+                <li>For frameworks like Next.js, React, Vue, and Svelte, use the package-based approach</li>
+                <li>For plain HTML, use the script tag approach shown above</li>
+            </ul>
+        </div>
+        
+        <h2>Supported Frameworks</h2>
+        <p>The <code>@vercel/speed-insights</code> package supports:</p>
+        <ul>
+            <li>Next.js (>= 13)</li>
+            <li>React (18, 19, 19.0.0-rc)</li>
+            <li>Vue (3+)</li>
+            <li>Svelte (4+)</li>
+            <li>SvelteKit (1+, 2+)</li>
+        </ul>
+        
+        <h2>Installation & Setup</h2>
+        <pre>npm install @vercel/speed-insights</pre>
+        
+        <p>Then in your entry point (app.js, index.js, main.js, etc.):</p>
+        <pre>import { injectSpeedInsights } from '@vercel/speed-insights';
+
+if (typeof window !== 'undefined') {
+  injectSpeedInsights();
+}</pre>
+        
+        <p>✅ All configured and ready to monitor your web vitals!</p>
+    </div>
+
+    <!-- Vercel Speed Insights for Plain HTML -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="https://cdn.vercel-analytics.com/v1/speed-insights/script.js"></script>
+</body>
+</html>
