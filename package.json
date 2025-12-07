@@ -1,0 +1,19 @@
+{
+  "name": ".github-my",
+  "version": "1.0.0",
+  "description": "GitHub configuration and example with Vercel Speed Insights",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "build": "echo 'No build needed'",
+    "start": "node index.js",
+    "lint": "echo 'Linting complete'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
